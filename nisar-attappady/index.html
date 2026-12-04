@@ -81,7 +81,37 @@
  </div>
 </section>
 
-<section class="band" id="results">
+<section class="band" id="field">
+ <div class="wrap">
+  <h2>From the field</h2>
+  <p class="fintro">Photos and short clips from the field survey, 13–16 October 2026, in plantations, scrub, grassland and forest across the block. Plot locations are not shown.</p>
+  <div class="vids">
+    <figure><video src="../assets/field/field_video_1.mp4" poster="../assets/field/field_video_1_poster.jpg" width="478" height="850" muted loop playsinline controls preload="metadata" aria-label="Video: Hills and farmland, Attappady."></video><figcaption>Hills and farmland, Attappady</figcaption></figure>
+    <figure><video src="../assets/field/field_video_2.mp4" poster="../assets/field/field_video_2_poster.jpg" width="478" height="850" muted loop playsinline controls preload="metadata" aria-label="Video: Crossing a stream during the survey."></video><figcaption>Crossing a stream during the survey</figcaption></figure>
+    <figure><video src="../assets/field/field_video_3.mp4" poster="../assets/field/field_video_3_poster.jpg" width="478" height="850" muted loop playsinline controls preload="metadata" aria-label="Video: Under the forest canopy."></video><figcaption>Under the forest canopy</figcaption></figure>
+  </div>
+  <div class="gal">
+    <figure><a href="../assets/field/field_01.jpg"><img src="../assets/field/field_01_t.jpg" style="object-position:0% 50%" width="720" height="366" loading="lazy" alt="Recording tree measurements in a eucalyptus plantation."></a><figcaption>Recording tree measurements in a eucalyptus plantation</figcaption></figure>
+    <figure><a href="../assets/field/field_02.jpg"><img src="../assets/field/field_02_t.jpg" style="object-position:0% 50%" width="720" height="366" loading="lazy" alt="Measuring tree height with the laser rangefinder."></a><figcaption>Measuring tree height with the laser rangefinder</figcaption></figure>
+    <figure><a href="../assets/field/field_03.jpg"><img src="../assets/field/field_03_t.jpg" width="720" height="366" loading="lazy" alt="Measuring height in open scrub with scattered trees."></a><figcaption>Measuring height in open scrub with scattered trees</figcaption></figure>
+    <figure><a href="../assets/field/field_04.jpg"><img src="../assets/field/field_04_t.jpg" width="702" height="720" loading="lazy" alt="Examining a tree in a hill plot."></a><figcaption>Examining a tree in a hill plot</figcaption></figure>
+    <figure><a href="../assets/field/field_05.jpg"><img src="../assets/field/field_05_t.jpg" width="720" height="366" loading="lazy" alt="Measuring the girth of an arecanut palm in a mixed plantation."></a><figcaption>Measuring the girth of an arecanut palm in a mixed plantation</figcaption></figure>
+    <figure><a href="../assets/field/field_06.jpg"><img src="../assets/field/field_06_t.jpg" width="720" height="366" loading="lazy" alt="Recording data in an open, dry plot."></a><figcaption>Recording data in an open, dry plot</figcaption></figure>
+    <figure><a href="../assets/field/field_07.jpg"><img src="../assets/field/field_07_t.jpg" style="object-position:50% 100%" width="702" height="720" loading="lazy" alt="Hill slopes with arecanut and banana plantations."></a><figcaption>Hill slopes with arecanut and banana plantations</figcaption></figure>
+    <figure><a href="../assets/field/field_08.jpg"><img src="../assets/field/field_08_t.jpg" width="702" height="720" loading="lazy" alt="Noting measurements on the field sheet."></a><figcaption>Noting measurements on the field sheet</figcaption></figure>
+  </div>
+  <p class="cap">Select a photo to open it at full size.</p>
+ </div>
+</section>
+<script>
+(function(){var vs=document.querySelectorAll('.vids video');if(!vs.length)return;
+if(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+if(!('IntersectionObserver' in window)){vs.forEach(function(x){var p=x.play();if(p)p.catch(function(){})});return}
+var io=new IntersectionObserver(function(es){es.forEach(function(e){var x=e.target;if(e.isIntersecting){var p=x.play();if(p)p.catch(function(){})}else{x.pause()}})},{threshold:0.3});
+vs.forEach(function(x){io.observe(x)})})();
+</script>
+
+<section class="band alt" id="results">
  <div class="wrap cols">
   <div>
    <h2>Results</h2>
