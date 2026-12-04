@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NISAR Biomass, Attappady</title>
+<meta name="description" content="Estimating the above-ground biomass of the 830 km² Attappady block in the Western Ghats with NISAR L- and S-band radar and 17 field plots, and testing">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body class="">
+<header class="band sheet">
+ <div class="wrap">
+  <nav aria-label="Site"><b><a href="../index.html">← Mohammed Shan N</a></b>
+   <span class="links"><a href="../index.html#projects">All projects</a><a href="#contact">Contact</a></span></nav>
+  <div class="hero">
+   <div>
+    <span class="kick">APGDGIST dissertation, IUCGIST, University of Kerala, 2025–2026</span>
+    <h1 style="margin-top:8px">Evaluating NISAR L- and S-band SAR for Above-Ground Biomass Estimation and Mapping in Attappady, Western Ghats</h1>
+    <p class="lede">Estimating the above-ground biomass of the 830 km² Attappady block in the Western Ghats with NISAR L- and S-band radar and 17 field plots, and testing how far the two bands can be trusted.</p>
+    <div class="facts"><div><b>830 km²</b>Attappady block, Palakkad</div><div><b>L- and S-band</b>NISAR, 14 August 2026</div><div><b>17 plots</b>398 trees measured</div><div><b>13–16 Oct 2026</b>field survey</div></div>
+    <a class="btn" href="#results">Results: will be updated</a>
+   </div>
+   <div><figure class="mapfig">
+     <img src="../assets/attappady_relief.png" width="1600" height="1254" alt="Shaded relief map of Attappady block: high hills in the north and west, lower land in the central valley and the east, with the three panchayat boundaries.">
+     <span class="lab" style="left:38%;top:27%">Pudur</span>
+     <span class="lab" style="left:47%;top:63%">Agali</span>
+     <span class="lab" style="left:72%;top:60%">Sholayur</span>
+     <span class="north">N</span>
+     <span class="scale" style="width:21.97%"><i></i>10 km</span>
+    </figure>
+    <div class="legend">
+     <h3>Attappady block, Palakkad district, Kerala</h3>
+     <div><div class="ramp" style="background:linear-gradient(90deg,#ece7d4,#ded0aa 14%,#c9b280 29%,#a88456 48%,#805c3a 71%,#563c28)"></div><div class="ticks"><span>300 m</span><span>900 m</span><span>1,500 m</span><span>2,100 m+</span></div></div>
+     <div class="lkeys"><span><i class="sym"></i>Block boundary</span><span><i class="sym d"></i>Grama panchayat boundary</span></div>
+     <p class="cap" style="margin:0">Elevation and hillshade from SRTM. Field plot locations are not shown.</p>
+    </div></div>
+  </div>
+ </div>
+</header>
+<section class="band" id="aim">
+ <div class="wrap cols">
+  <div>
+   <h2>Why this project</h2>
+   <p>NISAR, the joint NASA–ISRO mission launched in July 2025, is the first satellite to carry L-band and S-band radar together. L-band waves pass through the leaves and reflect from branches and trunks, where most of a tree's weight is held. S-band waves are shorter and respond more to the crown.</p>
+   <p>Attappady is a good place to test them. The block runs from wet hill forest next to Silent Valley in the west to dry, open land in the rain shadow of the east, with tree crops, plantations and grassland in between.</p>
+   <p>The main question is how accurately NISAR L-band and S-band radar data, together with terrain, can estimate and map the above-ground biomass of Attappady.</p>
+  </div>
+  <div class="rq">
+   <div><b>RQ1.</b> Which NISAR radar value is most closely linked to the field biomass of Attappady?</div>
+   <div><b>RQ2.</b> Does S-band, taken at the same time and from the same satellite, add useful information to L-band?</div>
+   <div><b>RQ3.</b> Does slope improve the model, and does it act through the radar signal or through the way people have used the land?</div>
+   <div><b>RQ4.</b> Is the accuracy of the model good enough to be useful?</div>
+  </div>
+ </div>
+</section>
+
+<section class="band alt" id="methods">
+ <div class="wrap cols w">
+  <div>
+   <h2>How the work was done</h2>
+   <div class="steps">
+    <div><div><h3>Choosing the plot sites</h3><p>GEDI L4A lidar footprints were used only to choose where to place the plots. 5,663 of the 10,771 footprints inside the block passed the quality checks, and were viewed over satellite images and Survey of India toposheets to plan access.</p></div></div>
+    <div><div><h3>Field inventory</h3><p>17 circular plots of 0.1 ha (radius 17.84 m), measured from 13 to 16 October 2026. For every tree of 10 cm DBH or more: species, girth at 1.3 m, total height with a laser rangefinder, and distance from the plot centre. 398 trees in all.</p></div></div>
+    <div><div><h3>Field biomass</h3><p>Tree biomass from the Chave et al. (2014) equation with wood density from the Global Wood Density Database, and the Goodman et al. (2013) equation for coconut and arecanut palms.</p></div></div>
+    <div><div><h3>Radar and terrain</h3><p>NISAR L2 GCOV L-band and S-band images from the same pass on 14 August 2026. Plot means of γ⁰ HH and HV backscatter, with slope and elevation from SRTM and land cover from ESA WorldCover.</p></div></div>
+    <div><div><h3>Models and testing</h3><p>Multiple regression, tested by leaving out single plots, clusters of nearby plots and whole regions, with bootstrap confidence intervals, and compared with seven machine learning methods.</p></div></div>
+    <div><div><h3>Mapping</h3><p>A 30 m biomass and carbon map of the block, with built-up land, bare land and water masked, and with maps of uncertainty and of the areas outside the range of the plots.</p></div></div>
+   </div>
+  </div>
+  <div>
+   <h3>Tools</h3>
+   <p>R (rGEDI, rhdf5, sf) for GEDI. Python in Google Colab (NumPy, pandas, h5py, Rasterio, GeoPandas, scikit-learn) for the field biomass, radar processing, models, tests and map. Google Earth Engine, ArcGIS Pro and Google Earth Pro. In the field: Garmin GPSMAP 64s and Hawke LRF 400 Professional.</p>
+  </div>
+ </div>
+ <div class="wrap" style="margin-top:26px">
+  <figure class="wide"><a href="../assets/nisar_workflow.jpg"><img src="../assets/nisar_workflow.jpg" width="1600" height="885" alt="Methodology flowchart: field inventory, NISAR radar processing, terrain and land cover, model building, validation and mapping."></a><figcaption class="cap">Methodology of the study. Select the figure to open it at full size.</figcaption></figure>
+ </div>
+</section>
+
+<section class="band" id="results">
+ <div class="wrap cols">
+  <div>
+   <h2>Results</h2>
+   <div class="pending"><b>Main results will be updated soon.</b><p>The field biomass of the plots, the accuracy of the models, and the biomass and carbon map of Attappady will be added here.</p></div>
+  </div>
+  <div>
+   <h2>Credits</h2>
+   <p>APGDGIST dissertation at the Inter-University Centre for Geospatial Information Science and Technology (IUCGIST), University of Kerala, supervised by Dr. Vineetha P, Assistant Professor. Expected 10 December 2026.</p>
+   <p class="cap">Data: NISAR (NASA and ISRO, through the Alaska Satellite Facility and the NRSC Bhoonidhi portal), GEDI and SRTM (NASA), ESA WorldCover. Field data from the author's own survey, October 2026.</p>
+  </div>
+ </div>
+</section>
+
+<section class="band"><div class="wrap pager"><a href="../index.html">← Profile and all projects</a><a href="https://shannazeer2355.github.io/uav-canopy-carbon/">UAV canopy height and carbon →</a></div></section>
+<footer class="band" id="contact">
+ <div class="wrap cols">
+  <div>
+   <h2>Contact</h2>
+   <p>E-mail: <a href="mailto:shangeography@gmail.com">shangeography@gmail.com</a></p>
+   <p><a href="https://www.linkedin.com/in/mohammed-shan-n-5562051ab">linkedin.com/in/mohammed-shan-n-5562051ab</a><br><a href="https://github.com/shannazeer2355">github.com/shannazeer2355</a><br><a href="https://orcid.org/0009-0007-5645-6313">ORCID 0009-0007-5645-6313</a></p>
+  </div>
+  <div>
+   <p><a href="../index.html">Profile and all projects</a></p>
+   <p>Based in Thiruvananthapuram, Kerala. Languages: English (fluent), Malayalam (native), Arabic (basic).</p>
+   <p>© 2026 Mohammed Shan N</p>
+  </div>
+ </div>
+</footer>
+</body>
+</html>
