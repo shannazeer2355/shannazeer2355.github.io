@@ -143,3 +143,23 @@ footer p{max-width:none}
 .gal a:hover img,.gal a:focus-visible img{transform:scale(1.03)}
 @media (max-width:760px){.gal{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (prefers-reduced-motion:reduce){.gal img{transition:none}}
+.flist{display:grid;gap:clamp(16px,2.4vw,26px)}
+.card.fw h3{margin:0;font-size:clamp(19px,2vw,23px)}
+.card.fw p{margin:0;max-width:80ch}
+.figs{display:grid;gap:clamp(10px,1.6vw,18px);align-items:start;margin-top:6px}
+.figs figure{margin:0}
+.figs h4{margin:0 0 6px;font-size:15px;font-weight:700}
+.figs a{display:block}
+.card.fw img{width:100%;height:auto;border:1px solid var(--line);border-radius:4px;background:#fff}
+.figs a:hover img,.figs a:focus-visible img{border-color:var(--ink)}
+@media(max-width:760px){.figs{grid-template-columns:minmax(0,1fr)!important}}
+.facts.fx{grid-template-columns:repeat(4,minmax(0,1fr));max-width:900px}
+@media(max-width:700px){.facts.fx{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.card.fw.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px clamp(18px,3vw,36px);align-items:start}
+.card.fw.two .txt{display:flex;flex-direction:column;gap:8px}
+.card.fw .final{margin:0}
+.card.fw .final h4{margin:0 0 6px;font-size:15px;font-weight:700}
+.card.fw .final a{display:block}
+.card.fw .final a:hover img,.card.fw .final a:focus-visible img{border-color:var(--ink)}
+@media(max-width:760px){.card.fw.two{grid-template-columns:minmax(0,1fr)}}
+.card.fw .final img{width:auto;max-width:100%;max-height:520px}
