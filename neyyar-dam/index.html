@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Neyyar Reservoir Sedimentation</title>
+<meta name="description" content="BSc Geography group project, University of Kerala, 2023: where sediment has settled in the Neyyar reservoir and how much storage it has lost, from Landsat images, water levels and storage-capacity curves.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Neyyar Reservoir Sedimentation">
+<meta property="og:description" content="BSc Geography group project, University of Kerala, 2023: where sediment has settled in the Neyyar reservoir and how much storage it has lost, from Landsat images, water levels and storage-capacity curves.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230c3b2a'/%3E%3Ctext x='16' y='22' font-family='Arial,sans-serif' font-size='15' font-weight='700' fill='%23fff' text-anchor='middle'%3EMS%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body class="">
+<header class="band sheet">
+ <div class="wrap">
+  <nav aria-label="Site"><b><a href="../index.html">← Mohammed Shan N</a></b>
+   <span class="links"><a href="../index.html#projects">All projects</a><a href="#contact">Contact</a></span></nav>
+  <div class="hero">
+   <div>
+    <span class="kick">BSc Geography group project, University of Kerala, 2023</span>
+    <h1 style="margin-top:8px">Sedimentation and its Impact on Reservoir Morphometry: A Case Study of Neyyar Dam Reservoir, Kerala, India</h1>
+    <p class="lede">Finding where sediment has settled in the Neyyar reservoir, and how much storage it has lost, from Landsat images taken between 2008 and 2020, reservoir water levels and storage-capacity curves.</p>
+    <div class="facts"><div><b>8.84 million m³</b>storage lost at full level, 1973 to 2015</div><div><b>8.3%</b>of the original capacity</div><div><b>77.5 m</b>water level with the most sediment</div><div><b>1.86 km²</b>area changed most, at that level</div></div>
+   </div>
+   <div><figure class="mapfig"><img src="../assets/neyyar/location.jpg" width="1357" height="942" alt="Location map: Kerala, Thiruvananthapuram district and the Neyyar reservoir."></figure>
+    <p class="cap" style="color:color-mix(in srgb,#fff 78%,var(--deep))">Location of the Neyyar reservoir in Thiruvananthapuram district, Kerala. Map from the project report.</p></div>
+  </div>
+ </div>
+</header>
+
+<section class="band" id="aim">
+ <div class="wrap cols">
+  <div>
+   <h2>Why this project</h2>
+   <p>The Neyyar reservoir, in the east of Thiruvananthapuram district, supplies drinking water to Thiruvananthapuram city. Sediment carried down from the upper catchment has been filling it since the dam was commissioned in 1973. A 2015 study by the Irrigation Department reported a storage loss of about 0.75 million m³ a year and revised the reservoir's storage-capacity curve.</p>
+   <p>This project set out to find which parts of the reservoir have filled with sediment, so that de-silting can be aimed where it matters most.</p>
+  </div>
+  <div class="rq">
+   <div><b>Aim 1.</b> Understand the level of sedimentation in the Neyyar reservoir.</div>
+   <div><b>Aim 2.</b> Find the areas of greatest morphometric change caused by sedimentation.</div>
+   <div><b>Aim 3.</b> Test how well the MNDWI technique picks out water from satellite images.</div>
+  </div>
+ </div>
+</section>
+
+<section class="band alt" id="methods">
+ <div class="wrap cols w">
+  <div>
+   <h2>How the work was done</h2>
+   <div class="steps">
+    <div><div><h3>Storage-capacity curves</h3><p>The initial (1973) and revised (2015) stage-capacity curves were compared to find the water levels with high, medium and low sediment deposition: 77.5 m, 80.55 m and 83.2 m.</p></div></div>
+    <div><div><h3>Choosing the images</h3><p>Landsat images were chosen for dates when the reservoir stood at those levels, using water-level records from the Irrigation Design and Research Board (IDRB), Thiruvananthapuram.</p></div></div>
+    <div><div><h3>Mapping water spread</h3><p>The Modified Normalized Difference Water Index (MNDWI; Xu, 2006) was computed from the green and shortwave-infrared bands, and turned into water / non-water maps. Thresholds were set for each date by trial and error, so that shallow water at the edges was included.</p></div></div>
+    <div><div><h3>Finding the changed areas</h3><p>Water-spread maps for different water levels were subtracted from each other to map the areas where sediment has changed the shape of the reservoir, and the area of each class was measured.</p></div></div>
+   </div>
+  </div>
+  <div>
+   <h3>Data</h3>
+   <p>Landsat 5 TM, 1 October 2008. Landsat 8 OLI/TIRS, 3 March 2018, 12 July 2019 and 9 April 2020. Reservoir water levels for the same dates from IDRB. Initial and revised storage-capacity curves.</p>
+   <h3>Tools</h3>
+   <p>QGIS (raster calculator and raster difference) and Google Earth Pro.</p>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="maps">
+ <div class="wrap">
+  <h2>Maps</h2>
+  <p class="fintro">Water spread of the reservoir on four dates, and the final map of sedimentation and morphometric change. Select a map to open it at full size.</p>
+  <div class="figs" style="grid-template-columns:repeat(2,minmax(0,1fr))">
+   <figure><h4>Water spread, 1 October 2008</h4><a href="../assets/neyyar/water_2008.jpg"><img src="../assets/neyyar/water_2008_t.jpg" width="760" height="474" loading="lazy" alt="Water spread of the Neyyar reservoir on 1 October 2008, from Landsat 5 TM."></a></figure>
+   <figure><h4>Water spread, 3 March 2018</h4><a href="../assets/neyyar/water_2018.jpg"><img src="../assets/neyyar/water_2018_t.jpg" width="760" height="495" loading="lazy" alt="Water spread of the Neyyar reservoir on 3 March 2018, from Landsat 8 OLI/TIRS."></a></figure>
+   <figure><h4>Water spread, 12 July 2019</h4><a href="../assets/neyyar/water_2019.jpg"><img src="../assets/neyyar/water_2019_t.jpg" width="760" height="495" loading="lazy" alt="Water spread of the Neyyar reservoir on 12 July 2019, from Landsat 8 OLI/TIRS."></a></figure>
+   <figure><h4>Water spread, 9 April 2020</h4><a href="../assets/neyyar/water_2020.jpg"><img src="../assets/neyyar/water_2020_t.jpg" width="760" height="495" loading="lazy" alt="Water spread of the Neyyar reservoir on 9 April 2020, from Landsat 8 OLI/TIRS."></a></figure>
+  </div>
+  <div class="figs" style="grid-template-columns:minmax(0,1fr);max-width:960px;margin-top:clamp(18px,3vw,30px)">
+   <figure><h4>Sedimentation and morphometric change, 1973 to 2020</h4><a href="../assets/neyyar/change_map.jpg"><img src="../assets/neyyar/change_map_t.jpg" width="760" height="495" loading="lazy" alt="Map of low, medium and high sediment deposition in the Neyyar reservoir."></a></figure>
+  </div>
+ </div>
+</section>
+
+<section class="band alt" id="results">
+ <div class="wrap cols">
+  <div>
+   <h2>Findings</h2>
+   <ul class="find">
+    <li>Storage at full reservoir level fell from 106.188 million m³ in 1973 to 97.345 million m³ in 2015, a loss of 8.84 million m³ (8.3%).</li>
+    <li>After the monsoon the reservoir is usually held at about 76 to 78.5 m. This acts as a temporary base level, and the most sediment settles there, at about 77.5 m.</li>
+    <li>Area of morphometric change: 1.86 km² at 77.5 m (high deposition), 1.33 km² at 80.55 m (medium) and 1.26 km² at 83.2 m (low).</li>
+    <li>Above 83.2 m, towards the full reservoir level of 84.75 m, there was little deposition and little change.</li>
+   </ul>
+   <p class="cap">Limits: water-level data below 73.45 m were not available, and cloud-free images were hard to find.</p>
+  </div>
+  <div>
+   <h2>Credits</h2>
+   <p>Group project by Mohammed Shan N and six classmates for the BSc in Geography, Government Arts and Science College, Kulathoor, Neyyattinkara (University of Kerala). Guided by Pratheep Kumar B, Assistant Professor, Department of Geography. Submitted in May 2023.</p>
+   <p class="cap">Data: Landsat (NASA and USGS), reservoir water levels from IDRB Thiruvananthapuram, and the storage-capacity curves of the Neyyar reservoir.</p>
+  </div>
+ </div>
+</section>
+<section class="band"><div class="wrap pager"><a href="../index.html">← Profile and all projects</a><a href="../nisar-attappady/index.html">NISAR biomass project →</a></div></section>
+<footer class="band" id="contact">
+ <div class="wrap cols">
+  <div>
+   <h2>Contact</h2>
+   <p>E-mail: <a href="mailto:shangeography@gmail.com">shangeography@gmail.com</a></p>
+   <p><a href="https://www.linkedin.com/in/mohammed-shan-n-5562051ab">linkedin.com/in/mohammed-shan-n-5562051ab</a><br><a href="https://github.com/shannazeer2355">github.com/shannazeer2355</a><br><a href="https://orcid.org/0009-0007-5645-6313">ORCID 0009-0007-5645-6313</a></p>
+  </div>
+  <div>
+   <p><a href="../index.html">Profile and all projects</a></p>
+   <p>Based in Thiruvananthapuram, Kerala. Languages: English (fluent), Malayalam (native), Arabic (basic).</p>
+   <p>© 2026 Mohammed Shan N</p>
+  </div>
+ </div>
+</footer>
+</body>
+</html>
