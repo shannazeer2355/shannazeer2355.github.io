@@ -111,6 +111,24 @@ var io=new IntersectionObserver(function(es){es.forEach(function(e){var x=e.targ
 vs.forEach(function(x){io.observe(x)})})();
 </script>
 
+<section class="band" id="radar">
+ <div class="wrap cols">
+  <div>
+   <h2>Radar view: L-band and S-band</h2>
+   <p>The same piece of Attappady as seen by the two NISAR bands on 14 August 2026, from the same pass. The animation steps through the L-band image, the S-band image, and then an overlay of the two in which L-band is red and S-band is cyan: red where L-band is stronger, cyan where S-band is stronger, and grey or white where they agree.</p>
+   <p>L-band has a wavelength of about 24 cm and S-band about 9 cm, so they respond differently to leaves, branches and trunks. How well each band tracks the field biomass is tested in the results below, which will be updated.</p>
+   <p class="cap">HV backscatter amplitude (the square root of γ⁰ power) for an area about 3 km across inside the block, at 10 m pixels. Each pixel is averaged with its 3 × 3 neighbours to reduce speckle, and each band is stretched to its own 2–98% range within the area, so the colours compare the bands' patterns, not their absolute levels. Data: NISAR L2 GCOV, with the radar terrain correction applied.</p>
+  </div>
+  <figure class="wide"><img src="../assets/radar/L_vs_S_HV_10m.gif" width="888" height="912" loading="lazy" alt="Animation of a 3 km area of Attappady. It steps through the NISAR L-band HV image, the S-band HV image, and a red and cyan overlay of the two, with latitude and longitude axes and a 1 km scale bar."><figcaption class="cap">NISAR L-band, S-band and L (red) + S (cyan) overlay, HV amplitude, 14 August 2026</figcaption></figure>
+ </div>
+ <div class="wrap" style="margin-top:2.5rem">
+  <h3>Colour composite of L-band</h3>
+  <p>NISAR's L-band product here is dual-polarised (HH and HV, no VV), so the colour image uses HH as red, HV as green and the HH/HV ratio as blue. Water and bare or cleared ground look very different from standing forest, which is why this view is a useful first look at the whole block before any biomass modelling.</p>
+  <figure class="wide"><img src="../assets/radar/L_RGB_block.jpg" width="1469" height="1124" loading="lazy" alt="NISAR L-band colour composite of the whole Attappady block with the block boundary in white, latitude and longitude axes, a 10 km scale bar, and separate HH, HV and HH/HV ratio panels on the right."><figcaption class="cap">Whole block, 14 August 2026, 30 m pixels. White line: block boundary. Reservoirs appear black. The blue, pink and green areas are not yet matched to land cover or to the field plots.</figcaption></figure>
+  <figure class="wide"><img src="../assets/radar/L_RGB_zoom.jpg" width="1476" height="1124" loading="lazy" alt="A closer NISAR L-band colour composite of about 10 km inside the Attappady block, with latitude and longitude axes, a 5 km scale bar, and separate HH, HV and HH/HV ratio panels on the right."><figcaption class="cap">Closer view, about 10 km across, 10 m pixels with 3 × 3 averaging. Each channel is stretched to its own 2–98% range, so colours show patterns within the area, not absolute backscatter.</figcaption></figure>
+ </div>
+</section>
+
 <section class="band alt" id="results">
  <div class="wrap cols">
   <div>
